@@ -1,0 +1,59 @@
+﻿ID,Nombre del Alimento,Categoría,Calorías (kcal),Proteína (g),Grasa (g),Carbohidratos (g),Fibra (g),Sodio (mg),Azúcar (g),Alergias,Apto Vegano,Apto Vegetariano,Apto Pescatariano,Porción Mínima (g),Porción Máxima (g),Porción Recomendada (g),Estado de Preparación,Tiempos de Comida,Fuente
+ALI-001,Pechuga de pollo cocida,Proteína,165,31.0,3.6,0.0,0.0,74,0.0,Ninguno,No,No,No,80,250,150,Cocido,"Comida, Cena",USDA FoodData Central / SMAE
+ALI-002,Pechuga de pavo cocida,Proteína,135,29.0,1.7,0.0,0.0,68,0.0,Ninguno,No,No,No,80,250,150,Cocido,"Comida, Cena",USDA FoodData Central / SMAE
+ALI-003,Lomo de cerdo magro cocido,Proteína,143,26.0,3.5,0.0,0.0,58,0.0,Ninguno,No,No,No,80,220,140,Cocido,"Comida, Cena",USDA FoodData Central / SMAE
+ALI-004,Salmón al horno o plancha,Proteína,208,20.0,13.0,0.0,0.0,59,0.0,Pescado,No,No,Sí,80,220,150,Cocido,"Comida, Cena",USDA FoodData Central / SMAE
+ALI-005,Atún en agua drenado,Proteína,116,25.5,0.8,0.0,0.0,247,0.0,Pescado,No,No,Sí,60,200,120,Preparado,"Comida, Cena, Colación",USDA FoodData Central / SMAE
+ALI-006,Camarón cocido,Proteína,99,24.0,0.3,0.2,0.0,111,0.0,Mariscos,No,No,Sí,80,220,150,Cocido,"Comida, Cena",USDA FoodData Central / SMAE
+ALI-007,Huevo entero cocido,Proteína,155,13.0,11.0,1.1,0.0,124,1.1,Huevo,No,Sí,Sí,50,200,100,Cocido,"Desayuno, Cena",USDA FoodData Central / SMAE
+ALI-008,Claras de huevo cocidas,Proteína,52,10.9,0.2,0.7,0.0,166,0.7,Huevo,No,Sí,Sí,60,250,150,Cocido,"Desayuno, Cena",USDA FoodData Central / SMAE
+ALI-009,Yogur griego natural descremado,Lácteo,59,10.0,0.4,3.6,0.0,36,3.2,Lácteos,No,Sí,Sí,100,250,150,Preparado,"Desayuno, Colación",USDA FoodData Central / SMAE
+ALI-010,Yogur griego natural entero,Lácteo,97,9.0,5.0,3.6,0.0,35,3.6,Lácteos,No,Sí,Sí,100,250,150,Preparado,"Desayuno, Colación",USDA FoodData Central / SMAE
+ALI-011,Queso cottage bajo en grasa,Lácteo,98,11.0,2.3,3.4,0.0,364,2.7,Lácteos,No,Sí,Sí,60,200,120,Preparado,"Desayuno, Cena, Colación",USDA FoodData Central / SMAE
+ALI-012,Leche descremada,Lácteo,34,3.4,0.1,5.0,0.0,42,5.0,Lácteos,No,Sí,Sí,150,300,240,Preparado,"Desayuno, Cena, Colación",USDA FoodData Central / SMAE
+ALI-013,Bebida de soya sin azúcar,Proteína,33,3.3,1.8,1.1,0.6,38,0.4,Soya,Sí,Sí,Sí,150,300,240,Preparado,"Desayuno, Cena, Colación",USDA FoodData Central
+ALI-014,Tofu firme cocido,Proteína,144,17.3,8.7,2.8,2.3,14,0.6,Soya,Sí,Sí,Sí,80,250,150,Cocido,"Desayuno, Comida, Cena",USDA FoodData Central / SMAE
+ALI-015,Tempeh cocido,Proteína,193,20.3,10.8,7.6,5.0,9,0.0,Soya,Sí,Sí,Sí,80,200,120,Cocido,"Comida, Cena",USDA FoodData Central
+ALI-016,Edamame cocido,Leguminosa,121,11.9,5.2,8.9,5.2,6,2.2,Soya,Sí,Sí,Sí,60,200,120,Cocido,"Comida, Cena, Colación",USDA FoodData Central
+ALI-017,Lentejas cocidas,Leguminosa,116,9.0,0.4,20.1,7.9,2,1.8,Ninguno,Sí,Sí,Sí,80,250,150,Cocido,"Comida, Cena",USDA FoodData Central / SMAE
+ALI-018,Proteína de suero en polvo (Whey),Proteína,370,75.0,5.0,10.0,0.0,180,4.0,Lácteos,No,Sí,Sí,25,60,30,Preparado,"Desayuno, Colación",ISSN (2017) / USDA
+ALI-019,Proteína vegetal de guisante en polvo,Proteína,380,75.0,5.0,10.0,3.0,320,1.0,Ninguno,Sí,Sí,Sí,25,60,30,Preparado,"Desayuno, Colación",ISSN (2017) / USDA
+ALI-020,Garbanzos cocidos,Leguminosa,164,8.9,2.6,27.4,7.6,7,4.8,Ninguno,Sí,Sí,Sí,80,250,150,Cocido,"Comida, Cena",USDA FoodData Central / SMAE
+ALI-021,Frijoles negros cocidos,Leguminosa,132,8.9,0.5,23.7,8.7,2,0.3,Ninguno,Sí,Sí,Sí,80,250,150,Cocido,"Desayuno, Comida, Cena",USDA FoodData Central / SMAE
+ALI-022,Quinoa cocida,Carbohidrato,120,4.4,1.9,21.3,2.8,7,0.9,Ninguno,Sí,Sí,Sí,80,250,150,Cocido,"Comida, Cena",USDA FoodData Central / SMAE
+ALI-023,Arroz blanco cocido,Carbohidrato,130,2.7,0.3,28.0,0.4,1,0.1,Ninguno,Sí,Sí,Sí,80,280,160,Cocido,"Comida, Cena",USDA FoodData Central / SMAE
+ALI-024,Arroz integral cocido,Carbohidrato,123,2.7,1.0,25.6,1.6,4,0.2,Ninguno,Sí,Sí,Sí,80,280,160,Cocido,"Comida, Cena",USDA FoodData Central / SMAE
+ALI-025,Avena en hojuelas seca,Carbohidrato,389,16.9,6.9,66.3,10.6,2,0.9,Gluten,Sí,Sí,Sí,30,100,60,Crudo,"Desayuno, Colación",USDA FoodData Central / SMAE
+ALI-026,Pasta de trigo cocida,Carbohidrato,158,5.8,0.9,30.9,1.8,1,0.6,"Trigo, Gluten",Sí,Sí,Sí,80,250,160,Cocido,"Comida, Cena",USDA FoodData Central / SMAE
+ALI-027,Papa cocida sin piel,Carbohidrato,87,1.9,0.1,20.1,1.8,5,0.9,Ninguno,Sí,Sí,Sí,100,300,180,Cocido,"Comida, Cena",USDA FoodData Central / SMAE
+ALI-028,Camote horneado,Carbohidrato,90,2.0,0.2,20.7,3.3,36,6.5,Ninguno,Sí,Sí,Sí,100,300,180,Cocido,"Comida, Cena",USDA FoodData Central / SMAE
+ALI-029,Tortilla de maíz,Carbohidrato,218,5.7,2.9,44.6,6.3,45,0.9,Ninguno,Sí,Sí,Sí,30,150,90,Preparado,"Desayuno, Comida, Cena",SMAE 5a Ed. / USDA
+ALI-030,Pan integral de trigo,Carbohidrato,247,13.0,3.4,41.0,6.8,400,5.6,"Trigo, Gluten",Sí,Sí,Sí,30,120,60,Preparado,"Desayuno, Cena",USDA FoodData Central / SMAE
+ALI-031,Plátano tabasco,Fruta,89,1.1,0.3,22.8,2.6,1,12.2,Ninguno,Sí,Sí,Sí,80,200,120,Crudo,"Desayuno, Colación",USDA FoodData Central / SMAE
+ALI-032,Manzana con cáscara,Fruta,52,0.3,0.2,13.8,2.4,1,10.4,Ninguno,Sí,Sí,Sí,100,220,150,Crudo,"Desayuno, Colación",USDA FoodData Central / SMAE
+ALI-033,Naranja fresca,Fruta,47,0.9,0.1,11.8,2.4,0,9.4,Ninguno,Sí,Sí,Sí,100,240,150,Crudo,"Desayuno, Colación",USDA FoodData Central / SMAE
+ALI-034,Fresas frescas,Fruta,32,0.7,0.3,7.7,2.0,1,4.9,Ninguno,Sí,Sí,Sí,80,250,150,Crudo,"Desayuno, Colación",USDA FoodData Central / SMAE
+ALI-035,Arándanos frescos (Blueberries),Fruta,57,0.7,0.3,14.5,2.4,1,10.0,Ninguno,Sí,Sí,Sí,60,180,100,Crudo,"Desayuno, Colación",USDA FoodData Central / SMAE
+ALI-036,Dátiles secos sin hueso,Fruta,277,1.8,0.2,75.0,6.7,1,66.5,Ninguno,Sí,Sí,Sí,20,60,30,Crudo,Colación,USDA FoodData Central
+ALI-037,Miel de abeja,Carbohidrato,304,0.3,0.0,82.4,0.2,4,82.1,Ninguno,No,Sí,Sí,10,35,20,Crudo,"Desayuno, Colación",USDA FoodData Central / SMAE
+ALI-038,Almendras naturales,Grasa,579,21.1,49.9,21.6,12.5,1,4.4,Frutos Secos,Sí,Sí,Sí,15,50,30,Crudo,"Desayuno, Colación",USDA FoodData Central / SMAE
+ALI-039,Nueces de castilla,Grasa,654,15.2,65.2,13.7,6.7,2,2.6,Frutos Secos,Sí,Sí,Sí,15,50,30,Crudo,"Desayuno, Colación",USDA FoodData Central / SMAE
+ALI-040,Pistaches naturales,Grasa,560,20.2,45.3,27.2,10.6,1,7.7,Frutos Secos,Sí,Sí,Sí,15,50,30,Crudo,Colación,USDA FoodData Central / SMAE
+ALI-041,Crema de cacahuate sin azúcar,Grasa,588,25.1,50.4,20.0,6.0,17,3.2,Cacahuate,Sí,Sí,Sí,15,45,30,Preparado,"Desayuno, Colación",USDA FoodData Central / SMAE
+ALI-042,Aguacate Hass,Grasa,160,2.0,14.7,8.5,6.7,7,0.7,Ninguno,Sí,Sí,Sí,40,150,80,Crudo,"Desayuno, Comida, Cena",USDA FoodData Central / SMAE
+ALI-043,Aceite de oliva extra virgen,Grasa,884,0.0,100.0,0.0,0.0,2,0.0,Ninguno,Sí,Sí,Sí,5,25,10,Crudo,"Comida, Cena",USDA FoodData Central / SMAE
+ALI-044,Semillas de chía secas,Grasa,486,16.5,30.7,42.1,34.4,16,0.0,Ninguno,Sí,Sí,Sí,10,35,15,Crudo,"Desayuno, Colación",USDA FoodData Central / SMAE
+ALI-045,Semillas de calabaza (Pepitas),Grasa,559,30.2,49.1,10.7,6.0,7,1.4,Ninguno,Sí,Sí,Sí,15,45,30,Crudo,Colación,USDA FoodData Central / SMAE
+ALI-046,Chocolate amargo 70–85% cacao,Postre,598,7.8,42.6,45.9,10.9,20,24.0,Lácteos,No,Sí,Sí,15,40,25,Preparado,Colación,USDA FoodData Central
+ALI-047,Gelatina sin azúcar preparada,Postre,10,1.6,0.0,0.9,0.0,42,0.0,Ninguno,No,No,No,100,250,150,Preparado,"Colación, Cena",SMAE 5a Ed.
+ALI-048,Yogur griego con fruta natural,Lácteo,88,8.0,1.0,12.0,0.5,40,9.5,Lácteos,No,Sí,Sí,100,220,150,Preparado,"Desayuno, Colación",USDA FoodData Central
+ALI-049,Barrita de proteína estándar,Postre,380,30.0,12.0,35.0,4.0,210,8.0,"Lácteos, Soya",No,Sí,Sí,40,70,60,Preparado,Colación,USDA FoodData Central
+ALI-050,Brócoli cocido al vapor,Vegetal,34,2.8,0.4,6.6,2.6,33,1.7,Ninguno,Sí,Sí,Sí,80,250,150,Cocido,"Comida, Cena",USDA FoodData Central / SMAE
+ALI-051,Espinaca cruda o al vapor,Vegetal,23,2.9,0.4,3.6,2.2,79,0.4,Ninguno,Sí,Sí,Sí,60,200,100,Crudo,"Desayuno, Comida, Cena",USDA FoodData Central / SMAE
+ALI-052,Calabacín (Zucchini) cocido,Vegetal,17,1.2,0.3,3.1,1.0,8,2.5,Ninguno,Sí,Sí,Sí,80,250,150,Cocido,"Comida, Cena",USDA FoodData Central / SMAE
+ALI-053,Zanahoria cruda o cocida,Vegetal,41,0.9,0.2,9.6,2.8,69,4.7,Ninguno,Sí,Sí,Sí,60,200,120,Crudo,"Comida, Cena, Colación",USDA FoodData Central / SMAE
+ALI-054,Pimiento morrón fresco,Vegetal,31,1.0,0.3,6.0,2.1,4,4.2,Ninguno,Sí,Sí,Sí,60,200,120,Crudo,"Desayuno, Comida, Cena",USDA FoodData Central / SMAE
+ALI-055,Tomate saladet fresco,Vegetal,18,0.9,0.2,3.9,1.2,5,2.6,Ninguno,Sí,Sí,Sí,60,220,120,Crudo,"Desayuno, Comida, Cena",USDA FoodData Central / SMAE
+ALI-056,Pepino fresco con cáscara,Vegetal,15,0.7,0.1,3.6,0.5,2,1.7,Ninguno,Sí,Sí,Sí,80,250,150,Crudo,"Comida, Cena, Colación",USDA FoodData Central / SMAE
+ALI-057,Semillas de sésamo (Ajonjolí) tostadas,Grasa,573,17.7,49.7,23.5,11.8,11,0.3,Sésamo,Sí,Sí,Sí,10,30,15,Preparado,"Desayuno, Comida, Cena",USDA FoodData Central / SMAE
+ALI-058,Tahini (Pasta de sésamo),Grasa,595,17.0,53.8,21.2,9.3,35,0.5,Sésamo,Sí,Sí,Sí,15,40,25,Preparado,"Comida, Cena, Colación",USDA FoodData Central
