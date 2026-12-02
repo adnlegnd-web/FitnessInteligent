@@ -35,7 +35,7 @@ Clona el repositorio desde una terminal:
 
 ```bash
 git clone https://github.com/adnlegnd-web/FitnessInteligent.git
-cd TU_REPOSITORIO
+cd cd .\FitnessInteligent\
 ```
 
 *(Alternativa: haz clic en **Code - Download ZIP** en GitHub, extrae la carpeta completa y abre esa carpeta en Visual Studio Code).*
@@ -46,12 +46,9 @@ cd TU_REPOSITORIO
 
 ```powershell
 python -m venv venv
+Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
 .\venv\Scripts\Activate.ps1
 ```
-
-> **Nota para Windows:** Si PowerShell bloquea la activación por políticas de ejecución, corre primero:
-> `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`
-> Confirma con `S` y vuelve a ejecutar `.\venv\Scripts\Activate.ps1`.
 
 **En macOS / Linux:**
 
